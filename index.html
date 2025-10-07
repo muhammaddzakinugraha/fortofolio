@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="light">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Portfolio – Muhammad Dzaki</title>
+
+  <!-- Tailwind + daisyUI (CDN) -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://cdn.jsdelivr.net/npm/daisyui@4.12.10/dist/full.min.css" rel="stylesheet" />
+
+  <!-- Icon set -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <!-- Custom Tailwind config (opsional) -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              50:  '#eef8f6',
+              100: '#d5efe9',
+              200: '#aee0d6',
+              300: '#7fcdbc',
+              400: '#56baa6',
+              500: '#38a393',   /* utama */
+              600: '#2e8479',
+              700: '#276a63',
+              800: '#205652',
+              900: '#1c4644',
+            }
+          },
+          boxShadow: {
+            soft: '0 10px 30px rgba(0,0,0,.08)',
+          }
+        }
+      }
+    }
+  </script>
+
+  <link href="assets/styles.css" rel="stylesheet" />
+
+
+</head>
+<body class="min-h-screen bg-base-100 text-base-content">
+
+  <!-- NAVBAR -->
+  <header class="sticky top-0 z-50 bg-base-100/80 backdrop-blur border-b border-base-200">
+    <div class="navbar container mx-auto px-4">
+      <div class="navbar-start">
+        <a href="#" class="font-semibold tracking-tight text-xl text-brand-600">Muhammad Dzaki Nugraha</a>
+      </div>
+
+      <div class="navbar-center hidden md:flex">
+        <ul class="menu menu-horizontal gap-2">
+          <li><a href="#home" class="hover:text-brand-600">Home</a></li>
+          <li><a href="#about" class="hover:text-brand-600">About</a></li>
+          <li><a href="#skills" class="hover:text-brand-600">Skills</a></li>
+          <li><a href="#projects" class="hover:text-brand-600">Projects</a></li>
+          <li><a href="#contact" class="hover:text-brand-600">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="navbar-end gap-2">
+        <!-- Theme toggle -->
+        <label class="swap swap-rotate btn btn-ghost btn-sm"
+               aria-label="Toggle theme" id="themeToggle">
+          <input type="checkbox" />
+          <svg class="swap-on w-5 h-5" data-lucide="moon"></svg>
+          <svg class="swap-off w-5 h-5" data-lucide="sun"></svg>
+        </label>
+        <div class="md:hidden dropdown dropdown-end">
+          <div tabindex="0" role="button" class="btn btn-ghost btn-circle">
+            <svg class="w-6 h-6" data-lucide="menu"></svg>
+          </div>
+          <ul tabindex="0" class="menu dropdown-content mt-3 p-2 shadow bg-base-100 rounded-box w-52">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section id="home" class="container mx-auto px-4 py-20 md:py-28">
+    <div class="grid md:grid-cols-2 items-center gap-10">
+      <div class="space-y-6 reveal">
+        <p class="text-sm uppercase tracking-widest text-brand-600/80">Front-End Developer & UI Designer</p>
+        <h1 class="text-4xl md:text-6xl font-black leading-tight">
+          Hi, I'm <span class="text-brand-600">Muhammad Dzaki Nugraha</span>
+        </h1>
+        <p class="text-base md:text-lg text-base-content/80 max-w-xl">
+          Saya menciptakan pengalaman digital yang menarik dan fungsional dengan teknologi modern—fokus pada
+          performa, aksesibilitas, dan desain yang manusiawi.
+        </p>
+        <div class="flex flex-wrap gap-3">
+          <a href="#projects" class="btn btn-primary bg-brand-600 border-brand-600 hover:bg-brand-700 magnet">Lihat Proyek</a>
+          <a href="#" class="btn btn-outline magnet">Unduh CV</a>
+        </div>
+
+        <div class="flex items-center gap-4 pt-2">
+          <a class="btn btn-ghost btn-sm rounded-full magnet" href="#" aria-label="GitHub"><svg data-lucide="github" class="w-5 h-5"></svg></a>
+          <a class="btn btn-ghost btn-sm rounded-full magnet" href="#" aria-label="LinkedIn"><svg data-lucide="linkedin" class="w-5 h-5"></svg></a>
+          <a class="btn btn-ghost btn-sm rounded-full magnet" href="#" aria-label="Instagram"><svg data-lucide="instagram" class="w-5 h-5"></svg></a>
+          <a class="btn btn-ghost btn-sm rounded-full magnet" href="mailto:email@example.com" aria-label="Email"><svg data-lucide="mail" class="w-5 h-5"></svg></a>
+        </div>
+      </div>
+
+      <div class="relative reveal">
+        <div class="w-64 h-64 md:w-80 md:h-80 rounded-3xl bg-gradient-to-br from-brand-200 to-brand-400/50 mx-auto shadow-soft magnet"></div>
+        <div class="absolute inset-0 -z-10 blur-3xl opacity-30 bg-gradient-to-tr from-brand-300 to-transparent rounded-full"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="bg-base-200/40">
+    <div class="container mx-auto px-4 py-16 md:py-24 grid md:grid-cols-2 gap-10">
+      <div class="reveal">
+        <h2 class="text-3xl md:text-4xl font-extrabold">Tentang <span class="text-brand-600">Saya</span></h2>
+        <p class="mt-6 leading-relaxed text-base-content/80">
+          Saya adalah seorang Front-End Developer dan UI Designer dengan lebih dari 3 tahun pengalaman.
+          Terbiasa membangun aplikasi web modern menggunakan React/Next.js, Tailwind CSS, dan ekosistem JavaScript.
+          Saya senang berkolaborasi, menulis clean code, dan merancang antarmuka yang ramah pengguna.
+        </p>
+        <div class="mt-6 flex gap-4">
+          <div class="stat shadow-sm magnet">
+            <div class="stat-title">Proyek</div>
+            <div class="stat-value text-brand-600">35+</div>
+            <div class="stat-desc">Produksi & eksperimen</div>
+          </div>
+          <div class="stat shadow-sm magnet">
+            <div class="stat-title">Klien</div>
+            <div class="stat-value text-brand-600">18</div>
+            <div class="stat-desc">Startup & UKM</div>
+          </div>
+        </div>
+      </div>
+      <div class="reveal">
+        <div class="card bg-base-100 shadow-soft magnet">
+          <div class="card-body">
+            <h3 class="card-title">Stack favorit</h3>
+            <ul class="list-disc ml-5 space-y-1 text-base-content/80">
+              <li>Next.js + React 19</li>
+              <li>Tailwind CSS + daisyUI</li>
+              <li>Node.js (Express) & REST</li>
+              <li>Prisma + PostgreSQL</li>
+              <li>Vercel / Netlify</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="container mx-auto px-4 py-16 md:py-24">
+    <h2 class="text-3xl md:text-4xl font-extrabold text-center reveal">Keahlian <span class="text-brand-600">Saya</span></h2>
+    <p class="text-center text-base-content/70 mt-2 reveal">Teknologi dan tools yang saya gunakan sehari-hari.</p>
+
+    <div class="mt-10 grid sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-5">
+      <!-- Skill card -->
+      <div class="card bg-base-100 shadow-soft magnet reveal">
+        <div class="card-body">
+          <div class="flex items-center justify-between">
+            <span class="font-semibold">React</span>
+            <span class="badge badge-soft badge-outline">Frontend</span>
+          </div>
+          <progress class="progress progress-success mt-3" value="90" max="100"></progress>
+          <p class="text-sm text-base-content/70 mt-1">Proficiency: 90%</p>
+        </div>
+      </div>
+      <div class="card bg-base-100 shadow-soft magnet reveal">
+        <div class="card-body">
+          <div class="flex items-center justify-between">
+            <span class="font-semibold">Next.js</span>
+            <span class="badge badge-outline">Frontend</span>
+          </div>
+          <progress class="progress progress-success mt-3" value="85" max="100"></progress>
+          <p class="text-sm text-base-content/70 mt-1">Proficiency: 85%</p>
+        </div>
+      </div>
+      <div class="card bg-base-100 shadow-soft magnet reveal">
+        <div class="card-body">
+          <div class="flex items-center justify-between">
+            <span class="font-semibold">Tailwind CSS</span>
+            <span class="badge badge-outline">Frontend</span>
+          </div>
+          <progress class="progress progress-success mt-3" value="95" max="100"></progress>
+          <p class="text-sm text-base-content/70 mt-1">Proficiency: 95%</p>
+        </div>
+      </div>
+      <div class="card bg-base-100 shadow-soft magnet reveal">
+        <div class="card-body">
+          <div class="flex items-center justify-between">
+            <span class="font-semibold">JavaScript</span>
+            <span class="badge badge-outline">Frontend</span>
+          </div>
+          <progress class="progress progress-success mt-3" value="88" max="100"></progress>
+          <p class="text-sm text-base-content/70 mt-1">Proficiency: 88%</p>
+        </div>
+      </div>
+      <!-- Tambah skill lain sesuai kebutuhan -->
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="bg-base-200/40">
+    <div class="container mx-auto px-4 py-16 md:py-24">
+      <h2 class="text-3xl md:text-4xl font-extrabold text-center reveal">Proyek <span class="text-brand-600">Unggulan</span></h2>
+      <p class="text-center text-base-content/70 mt-2 reveal">Beberapa karya terbaik dengan teknologi modern.</p>
+
+      <!-- Filter -->
+      <div class="flex flex-wrap justify-center gap-3 mt-8 reveal" id="filterButtons">
+        <button class="btn btn-sm btn-active magnet" data-filter="all"><svg data-lucide="filter" class="w-4 h-4 mr-1"></svg>All</button>
+        <button class="btn btn-sm magnet" data-filter="web">Web</button>
+        <button class="btn btn-sm magnet" data-filter="ui">UI</button>
+        <button class="btn btn-sm magnet" data-filter="tools">Tools</button>
+      </div>
+
+      <!-- Cards -->
+      <div class="mt-10 grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Item -->
+        <article class="card bg-base-100 shadow-soft group magnet reveal" data-cat="web">
+          <figure class="overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1529101091764-c3526daf38fe?q=80&w=1200&auto=format&fit=crop"
+                 alt="E-Commerce" class="aspect-video w-full object-cover group-hover:scale-[1.02] transition">
+          </figure>
+          <div class="card-body">
+            <h3 class="card-title">E-Commerce Platform</h3>
+            <p class="text-sm text-base-content/70">Fitur lengkap & UI menarik.</p>
+            <div class="flex flex-wrap gap-2 mt-2">
+              <div class="badge">React</div>
+              <div class="badge">Next.js</div>
+              <div class="badge">Tailwind</div>
+              <div class="badge">Stripe</div>
+            </div>
+            <div class="card-actions justify-between mt-4">
+              <a class="btn btn-primary btn-sm bg-brand-600 border-brand-600">Demo</a>
+              <a class="btn btn-outline btn-sm">GitHub</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card bg-base-100 shadow-soft group magnet reveal" data-cat="tools">
+          <figure class="overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?q=80&w=1200&auto=format&fit=crop"
+                 alt="Task Management" class="aspect-video w-full object-cover group-hover:scale-[1.02] transition">
+          </figure>
+          <div class="card-body">
+            <h3 class="card-title">Task Management App</h3>
+            <p class="text-sm text-base-content/70">Drag & drop, real-time collaboration.</p>
+            <div class="flex flex-wrap gap-2 mt-2">
+              <div class="badge">React</div>
+              <div class="badge">Node.js</div>
+              <div class="badge">Socket.io</div>
+              <div class="badge">MongoDB</div>
+            </div>
+            <div class="card-actions justify-between mt-4">
+              <a class="btn btn-primary btn-sm bg-brand-600 border-brand-600">Demo</a>
+              <a class="btn btn-outline btn-sm">GitHub</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card bg-base-100 shadow-soft group magnet reveal" data-cat="ui">
+          <figure class="overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?q=80&w=1200&auto=format&fit=crop"
+                 alt="Mobile Banking UI" class="aspect-video w-full object-cover group-hover:scale-[1.02] transition">
+          </figure>
+          <div class="card-body">
+            <h3 class="card-title">Mobile Banking UI</h3>
+            <p class="text-sm text-base-content/70">Desain ramah pengguna.</p>
+            <div class="flex flex-wrap gap-2 mt-2">
+              <div class="badge">Figma</div>
+              <div class="badge">Prototyping</div>
+              <div class="badge">UI/UX</div>
+            </div>
+            <div class="card-actions justify-between mt-4">
+              <a class="btn btn-primary btn-sm bg-brand-600 border-brand-600">Demo</a>
+              <a class="btn btn-outline btn-sm">GitHub</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="container mx-auto px-4 py-16 md:py-24">
+    <h2 class="text-3xl md:text-4xl font-extrabold text-center reveal">Mari <span class="text-brand-600">Berkolaborasi</span></h2>
+    <p class="text-center text-base-content/70 mt-2 reveal">Punya proyek menarik? Ceritakan idemu.</p>
+
+    <div class="grid md:grid-cols-2 gap-8 mt-10">
+      <div class="space-y-4 reveal">
+        <div class="flex items-center gap-3 p-4 rounded-2xl bg-base-200 magnet">
+          <svg data-lucide="mail" class="w-5 h-5"></svg>
+          <div>
+            <p class="font-medium">Email</p>
+            <p class="text-sm text-base-content/70">rifqi@example.com</p>
+          </div>
+        </div>
+        <div class="flex items-center gap-3 p-4 rounded-2xl bg-base-200 magnet">
+          <svg data-lucide="github" class="w-5 h-5"></svg>
+          <div>
+            <p class="font-medium">GitHub</p>
+            <p class="text-sm text-base-content/70">github.com/rifqi</p>
+          </div>
+        </div>
+        <div class="flex items-center gap-3 p-4 rounded-2xl bg-base-200 magnet">
+          <svg data-lucide="linkedin" class="w-5 h-5"></svg>
+          <div>
+            <p class="font-medium">LinkedIn</p>
+            <p class="text-sm text-base-content/70">linkedin.com/in/rifqi</p>
+          </div>
+        </div>
+      </div>
+
+      <form class="card bg-base-100 shadow-soft reveal">
+        <div class="card-body">
+          <div class="form-control">
+            <label class="label"><span class="label-text">Nama Lengkap</span></label>
+            <input type="text" placeholder="Masukkan nama lengkap Anda" class="input input-bordered magnet" required />
+          </div>
+          <div class="form-control">
+            <label class="label"><span class="label-text">Email</span></label>
+            <input type="email" placeholder="nama@email.com" class="input input-bordered magnet" required />
+          </div>
+          <div class="form-control">
+            <label class="label"><span class="label-text">Pesan</span></label>
+            <textarea class="textarea textarea-bordered min-h-32 magnet" placeholder="Ceritakan tentang proyek atau kolaborasi yang Anda inginkan..." required></textarea>
+          </div>
+          <div class="card-actions justify-end">
+            <button class="btn btn-primary bg-brand-600 border-brand-600 magnet">Kirim Pesan</button>
+          </div>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="border-t border-base-200">
+    <div class="container mx-auto px-4 py-10">
+      <div class="flex flex-col md:flex-row items-center justify-between gap-4">
+        <p class="text-sm text-base-content/70">© <span id="year"></span> Muhammad Dzaki Nugraha. All rights reserved.</p>
+        <nav class="flex items-center gap-5">
+          <a href="#home" class="link link-hover">Home</a>
+          <a href="#about" class="link link-hover">About</a>
+          <a href="#projects" class="link link-hover">Projects</a>
+          <a href="#contact" class="link link-hover">Contact</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/main.js"></script>
+
+</body>
+</html>
